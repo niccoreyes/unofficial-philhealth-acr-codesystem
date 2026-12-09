@@ -2,8 +2,7 @@
   "resourceType": "ValueSet",
   "id": "phic-acr-rvs-hierarchical",
   "meta": {
-    "versionId": "1",
-    "lastUpdated": "2026-05-05T16:11:31.215278Z"
+    "lastUpdated": "2026-12-09T03:29:54Z"
   },
   "url": "http://www.philhealth.gov.ph/fhir/ValueSet/acr-rvs-hierarchical",
   "identifier": [
@@ -12,11 +11,12 @@
       "value": "urn:oid:2.16.840.1.113883.3.8.2.31"
     }
   ],
-  "version": "2.3.1",
+  "version": "2.6.0",
   "name": "PHICACRRVSHierarchical",
   "title": "PhilHealth ACR Library - RVS Hierarchical",
   "status": "active",
   "experimental": false,
+  "date": "2026-12-09T03:29:54Z",
   "publisher": "Philippine Health Insurance Corporation",
   "contact": [
     {
@@ -28,17 +28,17 @@
       ]
     }
   ],
-  "description": "Hierarchical ValueSet for RVS procedure codes from PhilHealth ACR Library. Structure: RVS (Category) -> ACR Groups -> RVS Codes. Contains 4,471 groups with 4,512 RVS codes.",
+  "description": "RVS branch: the RVS category, 4484 ACR groups and 4551 RVS codes.",
   "compose": {
     "include": [
       {
         "system": "http://www.philhealth.gov.ph/fhir/CodeSystem/acr-library",
-        "version": "2.3.1-hierarchical",
+        "version": "2.6.0-hierarchical",
         "filter": [
           {
-            "property": "codeType",
-            "op": "in",
-            "value": "CATEGORY,GROUP,RVS"
+            "property": "concept",
+            "op": "is-a",
+            "value": "RVS"
           }
         ]
       }

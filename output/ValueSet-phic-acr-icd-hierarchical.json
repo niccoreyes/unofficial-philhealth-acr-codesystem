@@ -2,8 +2,7 @@
   "resourceType": "ValueSet",
   "id": "phic-acr-icd-hierarchical",
   "meta": {
-    "versionId": "1",
-    "lastUpdated": "2026-05-05T16:11:31.215028Z"
+    "lastUpdated": "2026-12-09T03:29:54Z"
   },
   "url": "http://www.philhealth.gov.ph/fhir/ValueSet/acr-icd-hierarchical",
   "identifier": [
@@ -12,11 +11,12 @@
       "value": "urn:oid:2.16.840.1.113883.3.8.2.30"
     }
   ],
-  "version": "2.3.1",
+  "version": "2.6.0",
   "name": "PHICACRICDHierarchical",
   "title": "PhilHealth ACR Library - ICD-10 Hierarchical",
   "status": "active",
   "experimental": false,
+  "date": "2026-12-09T03:29:54Z",
   "publisher": "Philippine Health Insurance Corporation",
   "contact": [
     {
@@ -28,17 +28,17 @@
       ]
     }
   ],
-  "description": "Hierarchical ValueSet for ICD-10 diagnosis codes from PhilHealth ACR Library. Structure: ICD (Category) -> ACR Groups -> ICD Codes. Contains 342 groups with 4,705 ICD-10 codes.",
+  "description": "ICD-10 branch: the ICD category, 342 ACR groups and 4705 ICD-10 codes.",
   "compose": {
     "include": [
       {
         "system": "http://www.philhealth.gov.ph/fhir/CodeSystem/acr-library",
-        "version": "2.3.1-hierarchical",
+        "version": "2.6.0-hierarchical",
         "filter": [
           {
-            "property": "codeType",
-            "op": "in",
-            "value": "CATEGORY,GROUP,ICD"
+            "property": "concept",
+            "op": "is-a",
+            "value": "ICD"
           }
         ]
       }

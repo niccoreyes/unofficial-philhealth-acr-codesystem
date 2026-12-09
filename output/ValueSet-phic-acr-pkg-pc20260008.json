@@ -1,0 +1,41 @@
+{
+  "resourceType": "ValueSet",
+  "id": "phic-acr-pkg-pc20260008",
+  "meta": {
+    "lastUpdated": "2026-12-09T03:29:54Z"
+  },
+  "url": "http://www.philhealth.gov.ph/fhir/ValueSet/acr-pkg-pc20260008",
+  "version": "2.6.0",
+  "name": "PHICACRPkgPC20260008",
+  "title": "PhilHealth ACR Package - LEPTOSPIROSIS BENEFIT PACKAGE (PC-2026-0008)",
+  "status": "active",
+  "experimental": false,
+  "date": "2026-12-09T03:29:54Z",
+  "publisher": "Philippine Health Insurance Corporation",
+  "contact": [
+    {
+      "telecom": [
+        {
+          "system": "url",
+          "value": "https://www.philhealth.gov.ph"
+        }
+      ]
+    }
+  ],
+  "description": "Codes in benefit package PC20260008 (PC-2026-0008; selection: MUTUALLY_EXCLUSIVE). 5 code(s).",
+  "compose": {
+    "include": [
+      {
+        "system": "http://www.philhealth.gov.ph/fhir/CodeSystem/acr-library",
+        "version": "2.6.0-hierarchical",
+        "filter": [
+          {
+            "property": "benefitPackage",
+            "op": "=",
+            "value": "PKG-PC20260008"
+          }
+        ]
+      }
+    ]
+  }
+}

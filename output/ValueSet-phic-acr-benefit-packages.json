@@ -1,0 +1,41 @@
+{
+  "resourceType": "ValueSet",
+  "id": "phic-acr-benefit-packages",
+  "meta": {
+    "lastUpdated": "2026-12-09T03:29:54Z"
+  },
+  "url": "http://www.philhealth.gov.ph/fhir/ValueSet/acr-benefit-packages",
+  "version": "2.6.0",
+  "name": "PHICACRBenefitPackages",
+  "title": "PhilHealth ACR Library - Benefit Packages",
+  "status": "active",
+  "experimental": false,
+  "date": "2026-12-09T03:29:54Z",
+  "publisher": "Philippine Health Insurance Corporation",
+  "contact": [
+    {
+      "telecom": [
+        {
+          "system": "url",
+          "value": "https://www.philhealth.gov.ph"
+        }
+      ]
+    }
+  ],
+  "description": "The 19 benefit packages defined in PhilHealth circulars.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://www.philhealth.gov.ph/fhir/CodeSystem/acr-library",
+        "version": "2.6.0-hierarchical",
+        "filter": [
+          {
+            "property": "concept",
+            "op": "descendent-of",
+            "value": "PKG"
+          }
+        ]
+      }
+    ]
+  }
+}
