@@ -1,0 +1,41 @@
+{
+  "resourceType": "ValueSet",
+  "id": "phic-acr-pkg-pc20260006",
+  "meta": {
+    "lastUpdated": "2026-12-09T03:29:54Z"
+  },
+  "url": "http://www.philhealth.gov.ph/fhir/ValueSet/acr-pkg-pc20260006",
+  "version": "2.6.0",
+  "name": "PHICACRPkgPC20260006",
+  "title": "PhilHealth ACR Package - ANTENATAL AND POSTPARTUM CARE BENEFIT PACKAGE (PC-2026-0006 REVISION 1)",
+  "status": "active",
+  "experimental": false,
+  "date": "2026-12-09T03:29:54Z",
+  "publisher": "Philippine Health Insurance Corporation",
+  "contact": [
+    {
+      "telecom": [
+        {
+          "system": "url",
+          "value": "https://www.philhealth.gov.ph"
+        }
+      ]
+    }
+  ],
+  "description": "Codes in benefit package PC20260006 (PC-2026-0006 Revision 1; selection: BUNDLED). 8 code(s).",
+  "compose": {
+    "include": [
+      {
+        "system": "http://www.philhealth.gov.ph/fhir/CodeSystem/acr-library",
+        "version": "2.6.0-hierarchical",
+        "filter": [
+          {
+            "property": "benefitPackage",
+            "op": "=",
+            "value": "PKG-PC20260006"
+          }
+        ]
+      }
+    ]
+  }
+}

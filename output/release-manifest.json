@@ -1,0 +1,43 @@
+{
+  "version": "2.6.0",
+  "codeSystemVersion": "2.6.0-hierarchical",
+  "dataAsOf": "2026-12-04",
+  "codeSystem": "CodeSystem-acr-hierarchical.json",
+  "valueSets": [
+    "ValueSet-phic-acr-hierarchical.json",
+    "ValueSet-phic-acr-icd-hierarchical.json",
+    "ValueSet-phic-acr-rvs-hierarchical.json",
+    "ValueSet-phic-acr-zbenefit-tranche.json",
+    "ValueSet-phic-acr-benefit-packages.json",
+    "ValueSet-phic-acr-pkg-pc20260006.json",
+    "ValueSet-phic-acr-pkg-pc20260008.json",
+    "ValueSet-phic-acr-pkg-pc20260019-z025a1.json",
+    "ValueSet-phic-acr-pkg-pc20260019-z025a2.json",
+    "ValueSet-phic-acr-pkg-pc20260019-z025b1.json",
+    "ValueSet-phic-acr-pkg-pc20260019-z025b2.json",
+    "ValueSet-phic-acr-pkg-pc20260019-z026a1.json",
+    "ValueSet-phic-acr-pkg-pc20260019-z026a2.json",
+    "ValueSet-phic-acr-pkg-pc20260019-z026b1.json",
+    "ValueSet-phic-acr-pkg-pc20260019-z026b2.json",
+    "ValueSet-phic-acr-pkg-pc20260020-z030a.json",
+    "ValueSet-phic-acr-pkg-pc20260020-z030b1.json",
+    "ValueSet-phic-acr-pkg-pc20260020-z030b2.json",
+    "ValueSet-phic-acr-pkg-pc20260020-z031a.json",
+    "ValueSet-phic-acr-pkg-pc20260020-z031b.json",
+    "ValueSet-phic-acr-pkg-pc20260020-z032a.json",
+    "ValueSet-phic-acr-pkg-pc20260020-z033a1.json",
+    "ValueSet-phic-acr-pkg-pc20260020-z033a2.json",
+    "ValueSet-phic-acr-pkg-pc20260020-z033b.json"
+  ],
+  "counts": {
+    "total": 14116,
+    "icdGroups": 342,
+    "rvsGroups": 4484,
+    "zGroups": 1,
+    "icdCodes": 4705,
+    "rvsCodes": 4551,
+    "zCodes": 9,
+    "packages": 19,
+    "conditionsCodes": 54
+  }
+}

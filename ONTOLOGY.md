@@ -1,5 +1,9 @@
 # PhilHealth ACR Library - Hierarchical Ontology (Refactored)
 
+> **Note (2.6.0):** This page describes the original 2.3.x design. Release 2.6.0 adds the `ZBEN` and `PKG`
+> categories, 21 properties and 21 ValueSets. See [README.md](README.md) and
+> [docs/BREAKING-CHANGES-2.6.0.md](docs/BREAKING-CHANGES-2.6.0.md) for the current structure.
+
 ## ✅ REFACTORING COMPLETE
 
 The ACR Library now has a **proper hierarchical ontology** like SNOMED CT.

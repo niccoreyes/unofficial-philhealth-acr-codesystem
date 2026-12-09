@@ -32,3 +32,4 @@ __pycache__/
 
 # Output files that can be regenerated (optional - comment out if you want to commit generated FHIR resources)
 # output/*.json
+backup/
